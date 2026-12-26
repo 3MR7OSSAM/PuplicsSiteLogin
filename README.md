@@ -3,7 +3,7 @@
 Signs in to your GitHub account and starts your private installer from it. For Ubuntu 24.04 or newer.
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/3MR7OSSAM/PuplicsSiteLogin/main/install.sh
+wget https://raw.githubusercontent.com/3MR7OSSAM/PuplicsSiteLogin/main/install.sh
 less install.sh
 bash install.sh
 ```

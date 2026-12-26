@@ -14,7 +14,7 @@ main() {
 
   echo "Installing git and GitHub's own sign-in program..."
   sudo apt-get update -q >/dev/null
-  sudo apt-get install -yq git gh python3-venv >/dev/null
+  sudo apt-get install -yq curl git gh python3-venv >/dev/null
 
   # The login stays in memory, and is gone when this script ends.
   work="$(mktemp -d /dev/shm/axio-start.XXXXXXXX)"
